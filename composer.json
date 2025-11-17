@@ -1,0 +1,24 @@
+{
+    "name" : "bbtshivam/inr-helper",
+    "description": "Simple INR formatting helper for Laravel.",
+    "type": "library",
+    "autoload": {
+        "psr-4": {
+            "Bbtshivam\\InrHelper\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Bbtshivam\\InrHelper\\InrHelperServiceProvider"
+            ]
+        }
+    },
+    "require": {
+        "php": ">=8.0",
+        "illuminate/support": "^10.0|^11.0|^12.0"
+    }
+}
